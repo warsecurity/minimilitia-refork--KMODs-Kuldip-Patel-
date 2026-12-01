@@ -41,4 +41,4 @@ If it prints `armeabi-v7a,armeabi`, the APK will run. If it's empty, it won't.
 
 ## Download
 
-[a6.apk](a6.apk)
+[MinimilitiaMod.apk](MinimilitiaMod.apk)
