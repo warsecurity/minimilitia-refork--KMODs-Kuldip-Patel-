@@ -13,3 +13,6 @@ check :
 armeabi-v7a,armeabi
 
  If it prints armeabi-v7a,armeabi, the APK will run. If it's empty, it won't.
+
+
+ NO NEED OF ADB JUST INSTALL AND TEST . BELIEVE THAT YOUR PHONE CPU & OS THATS ITS CAPABLE -_-
