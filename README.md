@@ -1,5 +1,10 @@
 # minimilitia-refork--KMODs-Kuldip-Patel-
 minimilitia-refork- KMODs(Kuldip Patel)!! supporting new android versions
+{ 
+versionCode='170'
+versionName='3.0.47'
+May 2018
+}
 
 
 version build is still 32bit 
