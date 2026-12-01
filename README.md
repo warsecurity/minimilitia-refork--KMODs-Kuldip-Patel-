@@ -41,4 +41,4 @@ If it prints `armeabi-v7a,armeabi`, the APK will run. If it's empty, it won't.
 
 ## Download
 
-[MinimilitiaMod.apk](MinimilitiaMod.apk)
+[MinimilitiaMod.apk](https://github.com/warsecurity/minimilitia-refork--KMODs-Kuldip-Patel-/raw/main/MinimilitiaMod.apk)
